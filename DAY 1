@@ -1,0 +1,105 @@
+day 1
+
+1
+
+marks = [78, 85, 62, 90, 71]
+
+print("Whole list:", marks)
+print("First mark:", marks[0])
+print("Last mark:", marks[-1])
+print("Number of marks:", len(marks))
+
+Output:
+Whole list: [78, 85, 62, 90, 71]
+First mark: 78
+Last mark: 71
+Number of marks: 5
+
+
+2
+    fruits = ["Apple", "Banana", "Mango", "Grapes"]
+
+for i, fruit in enumerate(fruits, start=1):
+    print(i, fruit)
+
+output:
+
+1 Apple
+2 Banana
+3 Mango
+4 Grapes
+
+3
+marks = [78, 85, 62, 90, 71]
+
+marks[2] = 95
+
+marks.append(88)
+
+print("Updated Marks:", marks)
+
+
+output:
+Updated Marks: [78, 85, 95, 90, 71, 88]
+
+4
+n = int(input("How many marks do you want to enter? "))
+
+marks = []
+
+for i in range(n):
+    m = int(input("Enter mark: "))
+    marks.append(m)
+
+print("Marks List:", marks)
+
+output:
+
+How many marks do you want to enter? 5
+Enter mark: 78
+Enter mark: 89
+Enter mark: 56
+Enter mark: 96
+Enter mark: 67
+Marks List: [78, 89, 56, 96, 67]
+
+5
+
+sales = [1200, 850, 920, 1500, 700]
+
+total = 0
+
+for i in sales:
+    total = total + i
+
+print("Daily Sales:", sales)
+print("Total Sales:", total)
+
+
+output:
+Daily Sales: [1200, 850, 920, 1500, 700]
+Total Sales: 5170
+
+
+6
+sales = [1200, 850, 920, 1500, 700]
+
+total = 0
+
+for i in sales:
+    total = total + i
+
+average = total / len(sales)
+
+print("Daily Sales:", sales)
+print("Total Sales:", total)
+print("Average Sales:", average)
+
+
+output:
+Daily Sales: [1200, 850, 920, 1500, 700]
+Total Sales: 5170
+Average Sales: 1034.0
+
+
+
