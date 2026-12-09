@@ -1,0 +1,220 @@
+day2 
+1
+
+
+roll = [101, 105, 102, 108, 103]
+
+n = int(input("Enter roll number: "))
+found = False
+
+for i in range(len(roll)):
+    if roll[i] == n:
+        print("Position:", i + 1)
+        found = True
+        break
+
+if found == False:
+    print("Not found")
+
+output:
+Enter roll number: 103
+Position: 5
+
+
+2
+votes = ["A", "B", "A", "C", "A", "B"]
+
+count = 0
+
+for i in votes:
+    if i == "A":
+        count += 1
+
+print("Candidate A votes:", count)
+
+
+output:
+Candidate A votes: 3
+
+3
+numbers = [4, 2, 4, 7, 4]
+
+for i in range(len(numbers)):
+    if numbers[i] == 4:
+        print("Position:", i + 1)
+
+output;
+Position: 1
+Position: 3
+Position: 5
+
+
+4
+
+queue = ["Ravi", "Meena", "Karan"]
+
+queue.append("Asha")
+
+queue.insert(0, "Divya")
+
+served = queue.pop(0)
+
+queue.remove("Meena")
+
+print("Served:", served)
+print("Waiting Queue:", queue)
+
+
+output:
+Served: Divya
+Waiting Queue: ['Ravi', 'Karan', 'Asha']
+
+
+5
+
+readings = [12, -5, 8, -1, 20]
+
+for i in range(len(readings)):
+    if readings[i] < 0:
+        readings[i] = 0
+
+print("Updated Readings:", readings)
+
+
+output:
+Updated Readings: [12, 0, 8, 0, 20]
+
+
+6
+
+sides = [1, 2, 3, 4, 5]
+
+areas = []
+
+for i in sides:
+    area = i * i
+    areas.append(area)
+
+print("Square Sides:", sides)
+print("Square Areas:", areas)
+
+
+output:
+Square Sides: [1, 2, 3, 4, 5]
+Square Areas: [1, 4, 9, 16, 25]
+
+
+7
+
+numbers = [10, 15, 22, 7, 8, 9]
+even = []
+odd = []
+
+for i in numbers:
+    if i % 2 == 0:
+        even.append(i)
+    else:
+        odd.append(i)
+
+print("Even Numbers:", even)
+print("Odd Numbers:", odd)
+
+
+output:
+Even Numbers: [10, 22, 8]
+Odd Numbers: [15, 7, 9]
+
+
+8
+
+numbers = [1, 2, 3, 4, 5]
+new_list = []
+
+for i in range(len(numbers) - 1, -1, -1):
+    new_list.append(numbers[i])
+
+print("Original List:", numbers)
+print("Reversed List:", new_list)
+
+
+output:
+Original List: [1, 2, 3, 4, 5]
+Reversed List: [5, 4, 3, 2, 1]
+
+
+9
+
+python_club = ["Asha", "Ravi", "Meena", "Karan"]
+ai_club = ["Meena", "Divya", "Ravi"]
+
+common = []
+
+for i in python_club:
+    if i in ai_club:
+        common.append(i)
+
+print("Students in Both Clubs:", common)
+
+
+
+output:
+Students in Both Clubs: ['Ravi', 'Meena']
+
+
+10
+roll = [101, 105, 102, 105, 103, 101]
+
+unique = []
+
+for i in roll:
+    if i not in unique:
+        unique.append(i)
+
+print("Original List:", roll)
+print("Unique Roll Numbers:", unique)
+
+
+output:
+Original List: [101, 105, 102, 105, 103, 101]
+Unique Roll Numbers: [101, 105, 102, 103]
+
+
+11
+numbers = [4, 1, 2, 1, 2]
+
+for i in numbers:
+    count = 0
+
+    for j in numbers:
+        if i == j:
+            count += 1
+
+    if count == 1:
+        print("Number appears once:", i)
+
+output:
+Number appears once: 4
+
+
+12
+
+scores = [45, 88, 67, 90, 82]
+
+highest = 0
+second = 0
+
+for i in scores:
+    if highest == 0 or i > highest:
+        second = highest
+        highest = i
+    elif i != highest and (second == 0 or i > second):
+        second = i
+
+print("Highest Score:", highest)
+print("Second Highest Score:", second)
+
+
+output;
+Highest Score: 90
+Second Highest Score: 88
+
