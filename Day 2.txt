@@ -1,0 +1,57 @@
+1
+marks = [78, 85, 62, 90, 71]
+
+highest = marks[0]
+
+for i in marks:
+    if i > highest:
+        highest = i
+
+print("Highest:", highest)
+
+
+2
+marks = [78, 85, 62, 90, 71]
+
+highest = marks[0]
+
+for i in marks:
+    if i > highest:
+        highest = i
+
+print("Highest:", highest)
+
+3
+marks = [78, 85, 62, 90, 71]
+
+total=0
+for i in marks:
+  total=total+i
+
+  print("Total:",total)
+
+4
+marks = [80, 20, 30, 60, 50]
+
+total = 0
+
+for i in marks:
+    total = total + i
+
+print("Total:", total)
+
+
+5
+
+marks = [78, 85, 62, 90, 71]
+
+total = 0
+
+for i in marks:
+    total = total + i
+
+average = total / len(marks)
+
+print("Average:", average)
+
+
